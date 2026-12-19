@@ -1,47 +1,30 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profil-github/banner-merge-dark.svg">
-  <img alt="Ghislain Levreau, chef de projet et ingénieur informatique. Web, IA, data. Disponible en CDI ou en mission." src="profil-github/banner-merge-light.svg">
-</picture>
+<a href="https://levreaughislain.com"><img src="entete.jpg" alt="Ghislain Levreau, ingénieur informatique, fondateur de GHIS!. Une enseigne peinte sur le mur crème d'une cour italienne, un cadran solaire, une fenêtre à persiennes." width="100%"></a>
+
+Ingénieur informatique, j'ai fondé [GHIS!](https://ghis.fr), un studio IA et web à Marseille. À côté, je construis beaucoup : des jeux, des outils, des expériences en 3D. La plupart ne sont pas finis. Plutôt que de les ranger, je les fais pousser dans un jardin, où chaque projet est une plante qui grandit avec son vrai historique de code.
+
+**[Entrer dans le jardin →](https://levreaughislain.com)**
 
 &nbsp;
 
-Je cadre des besoins, je coordonne des équipes et je livre. Polytech Marseille, cycle ingénieur, puis mastère en management de la transformation digitale. Fondateur de [GHIS!](https://ghis.fr), studio digital en PACA.
+### Ce qui pousse en ce moment
 
-&nbsp;
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://levreaughislain.com/#monemplacement"><img src="projets/monemplacement.jpg" alt="MonEmplacement"></a><br><b><a href="https://levreaughislain.com/#monemplacement">MonEmplacement</a></b><br><sub>en fleur : en ligne</sub></td>
+<td width="33%" valign="top"><a href="https://levreaughislain.com/#yadelia"><img src="projets/yadelia.jpg" alt="Yadelia"></a><br><b><a href="https://levreaughislain.com/#yadelia">Yadelia</a></b><br><sub>en fleur : en ligne</sub></td>
+<td width="33%" valign="top"><a href="https://levreaughislain.com/#crm"><img src="projets/crm.jpg" alt="CRM GHIS"></a><br><b><a href="https://levreaughislain.com/#crm">CRM GHIS</a></b><br><sub>en fleur : en ligne</sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://levreaughislain.com/#rikochet"><img src="projets/rikochet.jpg" alt="Rikochet"></a><br><b><a href="https://levreaughislain.com/#rikochet">Rikochet</a></b><br><sub>au repos depuis 2 mois</sub></td>
+<td width="33%" valign="top"><a href="https://levreaughislain.com/#howlong"><img src="projets/howlong.jpg" alt="How Long Do We Have?"></a><br><b><a href="https://levreaughislain.com/#howlong">How Long Do We Have?</a></b><br><sub>au repos depuis 4 mois</sub></td>
+<td width="33%" valign="top"><a href="https://levreaughislain.com/#pailloux"><img src="projets/pailloux.jpg" alt="Pailloux"></a><br><b><a href="https://levreaughislain.com/#pailloux">Pailloux</a></b><br><sub>en boutons : arrosé il y a 10 jours</sub></td>
+</tr>
+</table>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profil-github/diff-dark-2.svg">
-  <img alt="Journal des modifications de mon parcours. Développeur devient chef de projet. Étudiant devient dirigeant de GHIS!. Bac +5 ingénieur devient bac +6, mastère en management de la transformation digitale. Un projet à la fois devient un portefeuille de projets et de clients. Dernière ligne, en attente : la prochaine ligne reste à écrire." src="profil-github/diff-light-2.svg">
-</picture>
+27 projets, 1 722 commits. 6 en fleur, 4 en boutons, 14 au repos, 3 encore en graine. La plupart de ces dépôts sont privés : le jardin montre ce qu'ils deviennent.
 
-### Ce que je fais
+### Ailleurs
 
-**Pilotage.** Cadrage fonctionnel, spécifications, planification, suivi agile, recette, mise en production.
+[GHIS!](https://ghis.fr) · [LinkedIn](https://www.linkedin.com/in/levreaughislain/) · [le jardin](https://levreaughislain.com)
 
-**Web.** Conception et développement, du site vitrine au SaaS multi-clients. React, Next.js, Node.
-
-**IA et data.** Agents conversationnels, automatisation de processus, analyse de données.
-
-### Ce que j'ai livré
-
-**[monemplacement.fr](https://www.monemplacement.fr)** · produit GHIS. Un score d'opportunité commerciale par quartier, construit sur les registres publics français : Sirene, Insee, Bodacc, DVF. 807 quartiers analysés, environ 5 000 pages générées, étude d'implantation vendue en ligne. Conception produit, pipeline de données, développement, mise en production. Next.js, Python, Stripe.
-
-**HiveStock** · application mobile de gestion de garde-manger. Conception produit et développement, en cours. React Native, Expo.
-
-**Plateforme SaaS multi-clients et agent IA téléphonique** · missions d'ingénieur et de chef de projet, MOA et MOE, pour une SAS marseillaise. Next.js, AWS, OpenAI, Twilio.
-
-Ce travail tourne en production chez des clients ou en interne. Les dépôts ne sont pas publics, les liens mènent au résultat.
-
-### Stack
-
-React · Next.js · Node · TypeScript · Tailwind · PHP · Angular
-
-Python · SQL · MongoDB · Power BI
-
-AWS · Docker · Vercel · GitHub Actions
-
-Jira · Scrum · Figma · Claude Code
-
-### Contact
-
-[LinkedIn](https://www.linkedin.com/in/levreaughislain/) · [ghis.fr](https://ghis.fr) · [levreaughislain@gmail.com](mailto:levreaughislain@gmail.com)
+<sub>Mis à jour le 19 décembre 2026, depuis l'historique git des projets.</sub>
